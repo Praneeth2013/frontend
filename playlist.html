@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var songs = ["zoom","bonuse","glow","rush","spark"];   // topic 1 & 2
+        var plays = [320, 85, 210, 175];                         //topic 3
+
+
+        document.getElementById("nameRuselt").innerHTML = "songs: " + songs;
+        document.getElementById("countResult").innerHTML = "plays: " + plays;
+        document.getElementById("labelResult").innerHTML = "press the button above! ";
+
+
+        function sortAZ()    {songs.sort();
+            document.getElementById("nameRuselt").innerHTML = "A to Z: " + songs;}
+            function sortAZ()    {songs.sort();  song.reverse();
+            document.getElementById("nameRuselt").innerHTML = "Z to A: " + songs;}
+
+            function sortmost()    {songs.sort(function (a,b){return b-a;}); 
+document.getElementById("countResult").innerHTML = "most played first: " + plays;}
+
+    function sortleast()    {songs.sort(function (a,b){return a-b;}); 
+document.getElementById("countResult").innerHTML = "last played first: " + plays;}
+function addlabel(){var l = plays.map(function(c){return c+"plays;"})} ;
+ document.getElementById("labelResult").innerHTML = "labelled: " +l;}  
+
+
+        
+
+    </script>
+</body>
+</html>
