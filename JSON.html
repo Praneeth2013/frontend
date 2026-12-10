@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MY DELIVERY TRACKER</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {color: #ff5a43;}
+        button {
+            background-color: #ff5a43;
+            color: wheat;
+            padding: 10px 25px;
+            border: none;
+            border-radius:20px ;
+            cursor: pointer;
+            margin: 5px;
+        }
+        div {
+            border: 1px solid #ff5a43;
+            width: 280px;
+            margin: 6px auto;
+            padding: 8px 12px;
+            text-align: left;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>MY DELIVERI TRACKER</h1>
+    <button onclick="saveoder()">save oder</button>
+    <button onclick="startdeliveri()">start deliveri </button>
+
+
+    <div>JSON TEXT:<span id = "json-text"></span></div>
+    <div>loaded time:<span id = "loded-time"></span></div>
+    <div></div>loaded price:<span id = "loaded-price"></span></div>
+    <div>ruselt:<span id = "ruselt"></span></div>
+
+
+    <script>
+
+        let oder= {
+            item:"pizza",
+            price:5,
+            shop:"my snack shop"
+        };
+        document.getElementById("json-text").innerhtml =  jsontext;
+        document.getElementById("loaded-item").innerhtml =  ;
+
+    </script>
+</body>
+</html>
