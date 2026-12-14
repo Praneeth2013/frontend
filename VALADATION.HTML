@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+        body {
+            font-family:Arial, Helvetica, sans-serif ;
+            background-color: aliceblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1{
+            color: navy;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+            border: 2px solid navy;
+            border-radius: 6px;
+            weight: 220px;
+        }
+
+        button {
+            background-color: navy;
+            color: aliceblue;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+
+        #timer {
+            color: grey;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1>lucky draw</h1>
+<p>enter your name and guess a number to win !</p>
+
+<input type="text"id="name" placeholder="your name"required><br>
+<p id="msg-name"></p>
+
+<input type="number" id="guess" placeholder="guess the number(1 to 5)"min="1"max="5"required><br>
+<p id="msg-guess"></p>
+
+<button onclick="checkform()">try my luck !</button>
+<p id="result"></p>
+<p id="timer"></p>
+
+</body>
+</html>
